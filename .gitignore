@@ -1,0 +1,6 @@
+.env
+node_modules/
+wp-content/themes/skeleton/assets/style.css
+wp-content/themes/skeleton/assets/bundle.js
+wp-content/themes/skeleton/node_modules/
+wp-content/themes/skeleton/bundle.js
